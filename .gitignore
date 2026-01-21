@@ -1,0 +1,17 @@
+# Training data (proprietary)
+*.jsonl
+training_data/
+
+# Model weights (proprietary)
+lora_*/
+*.safetensors
+*.bin
+
+# Python
+__pycache__/
+*.pyc
+.env
+
+# System
+.DS_Store
+Thumbs.db

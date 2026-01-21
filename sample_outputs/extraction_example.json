@@ -1,0 +1,100 @@
+{
+  "rfp_structure": {
+    "solicitation_no": "25-FAC-8892",
+    "title": "Integrated Custodial and Janitorial Services",
+    "issuing_agency": "Example University",
+    "date_issued": "2025-12-03",
+    "schedule_of_events": {
+      "RFP_Release_Date": "2025-12-03",
+      "Mandatory_Pre_Proposal_Conference": "2025-12-12 09:00:00",
+      "Site_Tours": "2025-12-12 10:30:00",
+      "Deadline_for_Written_Inquiries": "2025-12-19 17:00:00",
+      "Proposal_Submission_Deadline": "2026-01-15 14:00:00",
+      "Contract_Commencement": "2026-07-01"
+    },
+    "general_terms_conditions": {
+      "term_of_contract": {
+        "initial_term": "3 years",
+        "start_date": "2026-07-01",
+        "end_date": "2029-06-30",
+        "renewal_options": "Two (2) additional one-year periods",
+        "total_potential_term": "5 years"
+      },
+      "insurance_requirements": {
+        "commercial_general_liability": "$2,000,000 per occurrence / $5,000,000 aggregate",
+        "workers_compensation": "Statutory Limits",
+        "automobile_liability": "$1,000,000 combined single limit",
+        "excess_umbrella_liability": "$10,000,000"
+      },
+      "compliance_background_checks": {
+        "criminal_history": "Nationwide criminal background checks (7-year lookback)",
+        "drug_screen": "10-panel drug screen",
+        "badging": "All vendor staff must display a University Contractor ID badge"
+      }
+    },
+    "scope_of_work": {
+      "facility_classification_standards": {
+        "Group_A": "Executive/Admissions - APPA Level 1 (Orderly Spotlessness)",
+        "Group_B": "Classrooms/Libraries/Labs - APPA Level 2 (Ordinary Tidiness)",
+        "Group_C": "Admin Offices - APPA Level 3 (Casual Inattention)",
+        "Group_D": "Athletic Concourses/Fieldhouse - Event-Driven"
+      },
+      "detailed_specifications": {
+        "hard_surface_floors": {
+          "daily": "Dust mop with treated microfiber. Spot damp mop spills",
+          "weekly": "Auto-scrub high-traffic corridors and lobbies",
+          "quarterly": "Machine scrub and recoat VCT areas",
+          "annually": "Complete strip and refinish (4 coats min)"
+        },
+        "restrooms_locker_rooms": {
+          "frequency": "Fully cleaned/disinfected nightly",
+          "day_porter_service": "Three (3) daily checks for high-volume restrooms"
+        }
+      },
+      "green_cleaning_sustainability": {
+        "chemicals": "Must be Green Seal (GS-37) or EcoLogo certified",
+        "equipment": "Vacuums must be HEPA-rated (CRI Seal of Approval)"
+      }
+    },
+    "staffing_requirements": {
+      "key_personnel": {
+        "account_director": "Must have 10+ years Higher Ed experience",
+        "night_shift_manager": "Non-working supervisor"
+      },
+      "living_wage_policy": {
+        "minimum_hourly_wage": "$18.50/hour"
+      },
+      "training_requirements": [
+        "OSHA Bloodborne Pathogens (annual)",
+        "GHS / Hazard Communication",
+        "FERPA (Data Privacy) awareness",
+        "Active Shooter / Emergency Lockout protocols"
+      ]
+    },
+    "site_products": [
+      "Towel Roll SlimRoll Scott KC 580'",
+      "Liner LDPE 37X50 1.5MIL Clear",
+      "Tissue Bath KC Coreless 2PLY",
+      "Disinfectant J-Fil Virex Plus",
+      "Mop Microfiber Disposable 18\"",
+      "Finish Floor Amplify High Solids",
+      "Cleaner Div Emerel Plus",
+      "Soap Antimicrobial Dial Gold",
+      "Pad Floor Brady 20\" Nat Blend White",
+      "Vacuum Wet Dry Proteam"
+    ],
+    "quality_assurance_kpi_penalties": {
+      "inspections": "Joint Inspections once per month",
+      "grading": "Based on APPA audit forms",
+      "deductions": {
+        "missed_shift": "$300 per employee per shift",
+        "failure_to_secure_building": "$500 per incident",
+        "running_out_of_supplies": "$100 per incident"
+      }
+    },
+    "building_summary": {
+      "total_buildings": 34,
+      "total_square_footage": "1,650,000 GSF"
+    }
+  }
+}
